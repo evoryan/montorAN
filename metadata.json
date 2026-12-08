@@ -1,0 +1,6 @@
+{
+  "name": "NetPulse NOC",
+  "description": "RT/RW Net monitoring system with Node.js + MySQL backend (MikroTik RouterOS v7 REST API, C-Data OLT SNMP, Gemini AI incident analysis) and Jetpack Compose technician app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
